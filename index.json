@@ -1,0 +1,36 @@
+{
+ "templates": [
+  {
+   "id": "gift-letter",
+   "title": "Gift Letter",
+   "tags": [
+    "gift",
+    "money",
+    "letter",
+    "notary"
+   ]
+  },
+  {
+   "id": "mutual-non-disclosure-agreement",
+   "title": "Mutual Non-Disclosure Agreement",
+   "tags": [
+    "nda",
+    "confidentiality",
+    "agreement",
+    "contract",
+    "notary"
+   ]
+  },
+  {
+   "id": "affidavit-of-name-discrepancy-one-and-the-same-person",
+   "title": "Affidavit of Name Discrepancy (One and the Same Person)",
+   "tags": [
+    "affidavit",
+    "sworn",
+    "name",
+    "same person",
+    "notary"
+   ]
+  }
+ ]
+}

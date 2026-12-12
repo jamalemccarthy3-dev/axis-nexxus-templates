@@ -1,0 +1,20 @@
+{
+ "text": "State of {{STATE}}, County of {{COUNTY}}.\n\nI, {{FULL_NAME}}, residing at {{ADDRESS}}, being duly sworn (or affirmed), state as follows:\n\nMy name appears as \"{{NAME_ONE}}\" on {{DOCUMENT_ONE}} and as \"{{NAME_TWO}}\" on {{DOCUMENT_TWO}}.\n\nBoth names refer to me, one and the same person. The difference is due to the following: {{REASON}}\n\nThe statements above are true and correct to the best of my knowledge and belief. I understand that a false statement made under oath or affirmation may be punishable as perjury or another offence.",
+ "title": "Affidavit of Name Discrepancy (One and the Same Person)",
+ "category": "affidavits",
+ "certificate": "jurat",
+ "tags": [
+  "affidavit",
+  "sworn",
+  "name",
+  "same person",
+  "notary"
+ ],
+ "signers": [
+  [
+   "Affiant",
+   "FULL_NAME"
+  ]
+ ],
+ "state_note": "Agencies, lenders and title companies often require their own wording. A legal name change needs a court order, not an affidavit."
+}

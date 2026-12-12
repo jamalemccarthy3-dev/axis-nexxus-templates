@@ -1,0 +1,23 @@
+{
+ "text": "I, {{FULL_NAME}}, of {{ADDRESS}}, County of {{COUNTY}}, State of {{STATE}}, give the following to {{RECIPIENT}}, who is my {{RELATIONSHIP}}: {{GIFT}}\n\nThis is a gift. No repayment, service or other payment is expected or has been agreed, now or later.\n\nI own what I am giving and have the right to give it.\n\n{{CUSTOM_CLAUSES}}",
+ "title": "Gift Letter",
+ "category": "contracts",
+ "certificate": "acknowledgment",
+ "tags": [
+  "gift",
+  "money",
+  "letter",
+  "notary"
+ ],
+ "signers": [
+  [
+   "Giver",
+   "FULL_NAME"
+  ],
+  [
+   "Recipient",
+   "RECIPIENT"
+  ]
+ ],
+ "state_note": "A lender, motor vehicle office or tax authority may require its own gift form or extra statements."
+}

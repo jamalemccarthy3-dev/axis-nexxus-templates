@@ -1,0 +1,24 @@
+{
+ "text": "This agreement is made on {{DATE}} between {{FULL_NAME}} of {{ADDRESS}} and {{OTHER_PARTY}} of {{OTHER_ADDRESS}}.\n\nThe parties expect to share confidential information for this purpose only: {{PURPOSE}}\n\nEach party will use the other's confidential information only for that purpose, protect it with reasonable care, and share it only with people who need it and are bound to keep it confidential.\n\nThis does not apply to information that is already public, was already lawfully known to the receiving party, is received lawfully from someone else, or is developed independently. A party may disclose what a law or court order requires.\n\nNothing in this agreement limits anyone's right to report a possible violation of law to a government agency.\n\nThese obligations last for {{TERM}} from the date above. This agreement is governed by the law of the State of {{STATE}}, County of {{COUNTY}}.\n\n{{CUSTOM_CLAUSES}}",
+ "title": "Mutual Non-Disclosure Agreement",
+ "category": "contracts",
+ "certificate": "acknowledgment",
+ "tags": [
+  "nda",
+  "confidentiality",
+  "agreement",
+  "contract",
+  "notary"
+ ],
+ "signers": [
+  [
+   "First party",
+   "FULL_NAME"
+  ],
+  [
+   "Second party",
+   "OTHER_PARTY"
+  ]
+ ],
+ "state_note": "Some confidentiality terms cannot be enforced, and no agreement may stop a person from reporting unlawful conduct to the authorities. Notarization is usually not required."
+}
